@@ -1,19 +1,19 @@
 {
-    "version": "4.8.1",
+    "version": "4.8.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ks1686/genv/releases/download/v4.8.1/genv_4.8.1_windows_amd64.zip",
+            "url": "https://github.com/ks1686/genv/releases/download/v4.8.2/genv_4.8.2_windows_amd64.zip",
             "bin": [
                 "genv.exe"
             ],
-            "hash": "ea8bc46a2ee32ddb8202ec90b766cdad0b0cf2222cb0fda4962699cd09d277a1"
+            "hash": "bd8cd6c6bd17b16797ba28d7e79d80a85dda15cd9b5d723f11a7e78fb2a5b1f7"
         },
         "arm64": {
-            "url": "https://github.com/ks1686/genv/releases/download/v4.8.1/genv_4.8.1_windows_arm64.zip",
+            "url": "https://github.com/ks1686/genv/releases/download/v4.8.2/genv_4.8.2_windows_arm64.zip",
             "bin": [
                 "genv.exe"
             ],
-            "hash": "f9eddbcc20f8d9cc9e8d05f1ba976feb0aed22261f34554d785475e3f3fb9478"
+            "hash": "39397c7c709eccc90149fd4bdd1aedefda5f0e29c65696fe027cbd96f3d51367"
         }
     },
     "homepage": "https://github.com/ks1686/genv",
